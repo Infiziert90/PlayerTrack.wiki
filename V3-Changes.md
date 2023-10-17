@@ -1,0 +1,52 @@
+# Purpose
+This is a list of all the major changes with V3 that have been released to stable after patch 6.5 / API v9.
+
+# Known Issues
+* Performance is slow in populated areas for people with large databases (except for "All Players" filter).
+* Players sometimes get "stuck" in the list when using the "Current Players" filter.
+
+# Requested Features
+There are still many open requests I'll be looking at in the future. You can find the full list on [GitHub Issues](https://github.com/kalilistic/PlayerTrack/issues). If you have an idea, please review these first and raise a ticket if it's something new. You can also add more detail to existing tickets with what you'd like to see.
+
+# Report an Issue
+If you run into an issue, you can report it on the PlayerTrack channel on the XIVLauncher Discord or on GitHub.
+
+# Changes
+
+## User Experience
+- Fixed display glitches in separate window view.
+- Color-coded lodestone statuses for quick identification.
+- Enhanced scrolling functionality on Encounters screen.
+
+## Localization & Customization
+- Enabled translation of all UI elements.
+- Introduced custom context menu indicator icons.
+- Added category separators in player lists.
+
+## Navigation & Accessibility
+- Simplified settings navigation.
+- Improved settings inheritance with multi-category support.
+- Added icon indicators for source of inherited settings.
+
+## Data Management
+- Implemented SQL Executor for advanced database inspection.
+- Added data cleanup feature for bulk deletion of old players and encounters.
+
+## Categories & Tags
+- Made category assignment optional.
+- Enabled multiple categories per player.
+- Added color-coded tags with a separate filter option.
+
+## Summary Screen Features
+- Added direct category setting.
+- Linked "Verified" button to Lodestone profile.
+
+## Backup & Storage
+- Compressed backups for space efficiency.
+- Adjusted backup frequency.
+- Moved backups to XIVLauncher folder.
+
+## Database & Performance
+- Fixed rare database corruption bug.
+- Reduced database size by 50%.
+- Transitioned from LiteDB to SQLite for better performance.
