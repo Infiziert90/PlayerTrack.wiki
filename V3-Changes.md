@@ -5,6 +5,9 @@ This is a list of all the major changes with V3 that have been released to stabl
 * Performance is slow in populated areas for people with large databases (except for "All Players" filter).
 * Players sometimes get "stuck" in the list when using the "Current Players" filter.
 
+# Migration
+PlayerTrack will open a one-time migration window after you update. This has been tested by quite a few users, however, there is always the chance of issues. If there is - don't worry - it runs a backup so you can try again after a fix. Follow the instructions and copy the error message. [Here's how you can restore the database to try again.](https://github.com/kalilistic/PlayerTrack/wiki/How-to-restore-V2-Database)
+
 # Requested Features
 There are still many open requests I'll be looking at in the future. You can find the full list on [GitHub Issues](https://github.com/kalilistic/PlayerTrack/issues). If you have an idea, please review these first and raise a ticket if it's something new. You can also add more detail to existing tickets with what you'd like to see.
 
