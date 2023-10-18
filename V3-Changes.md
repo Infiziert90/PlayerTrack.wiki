@@ -23,7 +23,10 @@ The default category was deleted and its settings have been applied to "Player D
 If there were issues with the category ranks in the backend, it was fixed during the migration. This could cause rank changes in some cases and is a one-time change. You can adjust the category ranks back to how you like in settings.
 
 ## How can I restore my database?
-https://github.com/kalilistic/PlayerTrack/wiki/How-to-restore-V2-Database
+See [here.](https://github.com/kalilistic/PlayerTrack/wiki/How-to-restore-V2-Database)
+
+## I use multiple clients and it's not working quite right.
+PlayerTrack doesn't officially support this. However, I've removed checks to prevent this from happening so you can try and see if it works for your use.
 
 # Changes
 
