@@ -28,6 +28,21 @@ See [here.](https://github.com/kalilistic/PlayerTrack/wiki/How-to-restore-V2-Dat
 ## I use multiple clients and it's not working?
 PlayerTrack doesn't officially support this. However, that being said, I've removed checks to block you in case it's still useable for your case.
 
+## Why am I getting a bunch of alerts now?
+
+Your alert settings were migrated as follows. The most common reason is your default category settings couldn't be reapplied and the new default is enabled. This can changed under "Player Defaults" in settings as a one-time fix.
+
+Default Settings
+- These should carry over 1-to-1 from your old "Default" category.
+- If your default category wasn't deleted, then now all three are enabled.
+
+Category Settings
+- These should carry over 1-to-1.
+
+Player Settings
+- There was previously only the "Proximity" alert on settings.
+- If this was enabled, I've also enabled the World Transfer/Name Change alerts at this level too.
+
 # Changes
 
 ## User Experience
