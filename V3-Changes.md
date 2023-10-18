@@ -14,6 +14,17 @@ There are still many open requests I'll be looking at in the future. You can fin
 # Report an Issue
 If you run into an issue, you can report it on the PlayerTrack channel on the XIVLauncher Discord or on GitHub.
 
+# FAQ
+
+**Where is my "Default" category?**
+The default category was deleted and its settings have been applied to "Player Defaults" in settings. The only exception is if there was something wrong with the category data and I couldn't figure out your default category. In this case, I'd suggest reviewing your categories after the migration and changing them manually as needed. If you still want players to go into a category by default, you can change this in settings.
+
+**Why did my Category order change?**
+If there were issues with the category ranks in the backend, it was fixed during the migration. This could cause rank changes in some cases and is a one-time change. You can adjust the category ranks back to how you like in settings.
+
+**How can I restore my database?**
+https://github.com/kalilistic/PlayerTrack/wiki/How-to-restore-V2-Database
+
 # Changes
 
 ## User Experience
