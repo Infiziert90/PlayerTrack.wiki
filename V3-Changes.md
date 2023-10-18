@@ -29,8 +29,7 @@ See [here.](https://github.com/kalilistic/PlayerTrack/wiki/How-to-restore-V2-Dat
 PlayerTrack doesn't officially support this. However, that being said, I've removed checks to block you in case it's still useable for your case.
 
 ## Why am I getting a bunch of alerts now?
-
-Your alert settings were migrated as follows. The most common reason is your default category settings couldn't be reapplied and the new default is enabled. This can changed under "Player Defaults" in settings as a one-time fix.
+Your alert settings were migrated as follows. The most common reason something changed is your default category settings couldn't be reapplied. This can changed under "Player Defaults" in settings as a one-time fix.
 
 Default Settings
 - These should carry over 1-to-1 from your old "Default" category.
