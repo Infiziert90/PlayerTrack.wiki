@@ -25,8 +25,8 @@ If there were issues with the category ranks in the backend, it was fixed during
 ## How can I restore my database?
 See [here.](https://github.com/kalilistic/PlayerTrack/wiki/How-to-restore-V2-Database)
 
-## I use multiple clients and it's not working quite right.
-PlayerTrack doesn't officially support this. However, I've removed checks to prevent this from happening so you can try and see if it works for your use.
+## I use multiple clients and it's not working?
+PlayerTrack doesn't officially support this. However, that being said, I've removed checks to block you in case it's still useable for your case.
 
 # Changes
 
